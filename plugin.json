@@ -1,0 +1,13 @@
+{
+  "id": "pieMenu",
+  "name": "Pie Menu",
+  "description": "Radial app launcher showing pinned dock apps in a circular menu",
+  "version": "1.0.0",
+  "author": "Roy C. Davies",
+  "type": "widget",
+  "component": "./PieMenu.qml",
+  "settings": "./PieSettings.qml",
+  "icon": "radio_button_unchecked",
+  "permissions": ["process", "settings_read", "settings_write"],
+  "requires_dms": ">=1.2.0"
+}
